@@ -1,0 +1,324 @@
+/*Extra Large Screens */
+
+@media (max-width: 1399px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Large Screens */
+@media (max-width: 1199px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  /* Sidebar */
+  .main-layout {
+    grid-template-columns: 70px minmax(0, 1fr);
+  }
+
+  .sidebar {
+    width: 70px;
+  }
+
+  .sidebar .logo .logo-info,
+  .sidebar ul li a,
+  .sidebar .section-2 h3 {
+    display: none;
+  }
+
+  .sidebar .sidebar-content {
+    padding: 20px 8px;
+  }
+
+  .sidebar .logo {
+    justify-content: center;
+    margin-bottom: 32px;
+  }
+
+  .sidebar .logo i {
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+    font-size: 18px;
+  }
+
+  .sidebar ul li {
+    justify-content: center;
+    padding: 12px 0;
+    gap: 0;
+  }
+
+  .sidebar ul li i {
+    padding: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  .sidebar .section-2 ul li i {
+    padding: 16px;
+  }
+
+  /* Main */
+  .main-layout .main {
+    min-width: 0;
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .main-layout .main .content {
+    min-width: 0;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .main-layout .main .content > * {
+    min-width: 0;
+    grid-column: 1 / -1;
+  }
+
+  /* Account Info */
+  .main-layout .main .content .account-info .cards {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .main-layout .main .content .account-info .cards .card-info {
+    grid-column: span 12;
+    min-width: 0;
+  }
+
+  /* Recent */
+  .main-layout .main .content .recent .cards {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .main-layout .main .content .recent .cards .recent-activities,
+  .main-layout .main .content .recent .cards .recent-actions,
+  .main-layout .main .content .recent .cards .recipt {
+    grid-column: span 12;
+    grid-row: auto;
+    min-width: 0;
+  }
+
+  /* Overview */
+
+  .main-layout .main .content .overview .cards {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: auto;
+  }
+
+  .main-layout .main .content .overview .cards .budget-overview,
+  .main-layout .main .content .overview .cards .income,
+  .main-layout .main .content .overview .cards .paymethods,
+  .main-layout .main .content .overview .cards .account-overview {
+    grid-column: span 12;
+    grid-row: auto;
+    min-width: 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  html {
+    font-size: 14px;
+  }
+
+  /* Hide Sidebar */
+  .main-layout {
+    display: block;
+    width: 100%;
+  }
+
+  .main-layout .sidebar {
+    display: none;
+  }
+
+  /* Main */
+  .main-layout .main {
+    grid-column: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    gap: 20px;
+  }
+
+  .main-layout .main .content {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .main-layout .main .content {
+    width: 100%;
+    min-width: 0;
+    grid-column: 1;
+  }
+
+  /* Header */
+  .main-layout .main .header,
+  .main-layout .main .header .header-content {
+    width: 100%;
+  }
+
+  .main-layout .main .header .header-content {
+    padding: 16px;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header .header-content .right-side,
+  .header .header-content .left-side {
+    gap: 12px;
+  }
+
+  /* Account Info */
+  .main-layout .main .content .account-info .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main-layout .main .content .account-info .cards .card-info {
+    grid-column: 1;
+    padding: 24px;
+  }
+
+  /* Recent */
+  .main-layout .main .content .recent .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main-layout .main .content .recent .cards .recent-activities,
+  .main-layout .main .content .recent .cards .recent-actions,
+  .main-layout .main .content .recent .cards .recipt {
+    grid-column: 1;
+    grid-row: auto;
+    min-width: 0;
+  }
+
+  /* Transactions */
+  .main-layout .main .content .recent .cards .recent-actions {
+    max-width: 100%;
+  }
+
+  .main-layout .main .content .recent .cards .recent-actions .info-description,
+  .main-layout .main .content .recent .cards .recent-actions .action {
+    min-width: 650px;
+  }
+
+  /* Overview */
+  .main-layout .main .content .overview .cards {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .main-layout .main .content .overview .cards .budget-overview,
+  .main-layout .main .content .overview .cards .income,
+  .main-layout .main .content .overview .cards .paymethods,
+  .main-layout .main .content .overview .cards .account-overview {
+    grid-column: 1;
+    grid-row: auto;
+    min-width: 0;
+  }
+
+  .main-layout .main .content .overview .income .charts {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .main-layout .main .content .overview .income .charts .chart-static {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* Accounts */
+  .overview .account-overview .accounts-cards {
+    flex-wrap: wrap;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 575px) {
+  html {
+    font-size: 13px;
+  }
+
+  /* Main */
+  .main-layout .main {
+    padding: 12px;
+    gap: 16px;
+  }
+
+  .main-layout .main .content {
+    gap: 16px;
+  }
+
+  /* Header */
+  .header .header-content {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .header .header-content .right-side {
+    gap: 8px;
+  }
+
+  .header .header-content .left-side {
+    gap: 6px;
+  }
+
+  .header .header-content .left-side .profile {
+    padding: 6px;
+    gap: 6px;
+  }
+
+  .header .header-content .left-side .profile-info {
+    display: none;
+  }
+
+  .header .header-content .left-side i {
+    width: 36px;
+    height: 36px;
+    padding: 10px;
+  }
+
+  /* Account Info */
+  .account-info .cards .card-info {
+    padding: 20px;
+  }
+
+  .account-info .cards .card-info .money {
+    font-size: 1.75rem;
+  }
+
+  .recent .cards .recent-activities,
+  .recent .cards .recent-actions,
+  .recent .cards .recipt,
+  .overview .budget-overview,
+  .overview .income,
+  .overview .paymethods,
+  .overview .account-overview {
+    padding: 16px;
+  }
+
+  .overview .budget-overview .budget-header h2,
+  .overview .income .income-header .header-name,
+  .overview .account-overview .account-header h2 {
+    font-size: 1rem;
+  }
+
+  .main-layout
+    .main
+    .content
+    .overview
+    .income
+    .charts
+    .chart-static
+    .analysis {
+    max-width: 65px;
+  }
+}
